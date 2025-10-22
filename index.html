@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<head>
+  <title>Enigma Resto Café W&J</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #1c1c1c;
+      color: #f5f5f5;
+    }
+    header {
+      background-color: #000; 
+      color: #FFD700; 
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.8em;
+      letter-spacing: 2px;
+    }
+    .links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .links a {
+      color: #FFD700;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 6px 12px;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+    }
+
+    .links a:hover {
+      background-color: #FFD700;
+      color: #000;
+    }
+    .logo {
+      background: url('enigma.jpg') no-repeat center center/cover;
+      height: 400px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #fff;
+      text-shadow: 2px 2px 6px #000;
+      font-size: 2.5em;
+      font-weight: bold;
+    }
+    section {
+      padding: 50px 20px;
+      text-align: center;
+      max-width: 1200px;
+      margin: auto;
+      border-radius: 12px;
+      margin-top: 30px;
+    }
+    h2 {
+      margin-bottom: 30px;
+      font-size: 2em;
+      color: #FFD700;
+      text-transform: uppercase;
+    }
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+    .menu-carta {
+      background: #2c2c2c;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .menu-carta:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(255,215,0,0.4);
+    }
+    .menu-carta img {
+      width: 100%;
+      height: 180px;
+      border-radius: 10px;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+    .menu-carta h3 {
+      margin: 10px 0;
+      color: #FFA000;
+    }
+    #carta {
+      background-color: #1e1e1e;
+    }
+    #postres {
+      background-color: #262626;
+    }
+    #bebidas {
+      background-color: #1e1e1e;
+    }
+    #horario {
+      background-color: #262626;
+    }
+    footer {
+      background-color: #000;
+      color: #FFD700;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    footer a {
+      color: #FFA000;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer a:hover {
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ENIGMA Resto-Café</h1>
+  <div class="links">
+    <a href="#carta">Carta</a>
+    <a href="#postres">Postres</a>
+    <a href="#bebidas">Bebidas</a>
+    <a href="#horario">Horario</a>
+  </div>
+  </header>
+  <div class="logo">
+  </div>
+
+  <section id="carta">
+    <h2>Nuestra Carta</h2>
+    <div class="menu">
+      <div class="menu-carta">
+        <img src="https://mrfogata.tiendada.com/api/scrooge/file/FL-43966983" alt="Alitas BBQ">
+        <h3>Alitas BBQ</h3>
+      </div>
+      <div class="menu-carta">
+        <img src="https://static.wixstatic.com/media/9755d8_a1a612def03a4b3e885d421ec3edf0c6~mv2.png/v1/fill/w_568,h_320,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/9755d8_a1a612def03a4b3e885d421ec3edf0c6~mv2.png" alt="Chaufa">
+        <h3>Chaufa</h3>
+      </div>
+      <div class="menu-carta">
+        <img src="https://www.paulinacocina.net/wp-content/uploads/2024/01/pollo-a-la-broaster-Paulina-Cocina-Recetas-1722251878.jpg" alt="Pollo Broaster">
+        <h3>Pollo Broaster</h3>
+      </div>
+      <div class="menu-carta">
+        <img src="https://cdn5.recetasdeescandalo.com/wp-content/uploads/2023/05/Salchipapa-muy-facil-y-rica.jpg" alt="Salchipapa">
+        <h3>Salchipapa</h3>
+      </div>
+      <div class="menu-carta">
+        <img src="https://resizer.glanacion.com/resizer/v2/gentileza-RGDDRKNE2ZHJNB2M2DK5JKL5EI.jpg?auth=d7d321d78fbdd6400132aaa2839faea749c0c09ffda36ee52718f2642ee2117d&width=1280&height=854&quality=70&smart=true" alt="Hamburguesa">
+        <h3>Hamburguesa</h3>
+      </div>
+      <div class="menu-carta">
+        <img src="data:image/jpeg;base64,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" alt="Caldo">
+        <h3>Caldo</h3>
+      </div><div class="menu-carta">
+        <img src="https://static.wixstatic.com/media/9755d8_d71ca202be204821be9eea42ff61ab27~mv2.jpg/v1/fill/w_600,h_400,al_c,q_80,enc_avif,quality_auto/9755d8_d71ca202be204821be9eea42ff61ab27~mv2.jpg" alt="Anticuchos">
+        <h3>Anticuchos</h3>
+      </div><div class="menu-carta">
+        <img src="https://i.ytimg.com/vi/KfM8UjY-lHs/maxresdefault.jpg" alt="Aeropuerto">
+        <h3>Aeropuerto</h3>
+      </div>
+    </div>
+  </section>
+
+  <section id="postres">
+    <h2>Postres</h2>
+    <div class="menu">
+      <div class="menu-carta">
+        <img src="https://www.pequerecetas.com/wp-content/uploads/2024/06/helado-de-fresa-casero-receta-768x576.jpg" alt="Helado">
+        <h3>Helado</h3>
+      </div>
+      <div class="menu-carta">
+        <img src="https://www.alqueria.com.co/_next/image?url=https%3A%2F%2Falqueriauploads.s3.us-east-1.amazonaws.com%2Fprod%2FCH_Fotos_Ensalada_de_frutas_1400x700_65da111bdb.jpg&w=3840&q=75" alt="Ensalada de Frutas">
+        <h3>Ensalada de Frutas</h3>
+      </div>
+      <div class="menu-carta">
+        <img src="https://www.goodnes.com/sites/g/files/jgfbjl321/files/srh_recipes/4ea3da0daf4577764b14da12ca06a22c.jpg" alt="Cheesecake">
+        <h3>Cheesecake</h3>
+      </div>
+    </div>
+  </section>
+
+  <section id="bebidas">
+    <h2>Bebidas</h2>
+    <div class="menu">
+      <div class="menu-carta">
+        <img src="https://7diasdesabor.com/wp-content/uploads/2022/08/AdobeStock_190152413-scaled.jpeg" alt="Limonada Frozen">
+        <h3>Limonada Frozen</h3>
+      </div>
+      <div class="menu-carta">
+        <img src="https://media.istockphoto.com/id/505168330/es/foto/taza-de-caf%C3%A9-con-granos-de-caf%C3%A9-con-leche-y-varillas-de-canela.jpg?s=612x612&w=0&k=20&c=ud_g_RyWoPSEJ4_KkpsQfFuWh3iVPlyiTHqpu69ayEg=" alt="Cappuccino">
+        <h3>Cappuccino</h3>
+      </div>
+      <div class="menu-carta">
+        <img src="https://lirp.cdn-website.com/586fb047/dms3rep/multi/opt/jugos+naturales-640w.jpg" alt="Jugo Natural">
+        <h3>Jugo Natural</h3>
+      </div>
+      <div class="menu-carta">
+        <img src="https://polleriaslagranja.com/wp-content/uploads/2022/10/La-Granja-Real-Food-Chicken-Jarra-de-Chicha-Morada.png" alt="Chicha Morada">
+        <h3>Chicha Morada</h3>
+      </div>
+    </div>
+  </section>
+
+  <section id="horario">
+    <h2>Horario de Atención</h2>
+    <p>Lunes a Viernes: 3:00 PM - 11:00 PM</p>
+    <p>Sábados y Domingos: 4:00 PM - 11:00 PM</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Enigma Resto Café</p>
+    <p>Contáctanos en 
+      <a href="https://web.facebook.com/p/Enigma-RESTO-CAFE-WJ-61566844147061/?_rdc=1&_rdr#" target="_blank">
+        Facebook Oficial
+      </a>
+    </p>
+    <p>Jr. Luis e. Cavero N°119, Huanta, Peru
+    </p>
+  </footer>
+</body>
+</html>
